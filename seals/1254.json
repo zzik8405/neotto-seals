@@ -1,0 +1,7 @@
+{
+  "draw_number": 1254,
+  "sealed_at": "2026-12-12T11:05:18.683+00:00",
+  "seal": "40cfbb26f10e21d708369274ffc57afb2dbc206ba415acfc3ecf973275294b15",
+  "canon_version": "v1",
+  "canon_rule": "여섯 숫자 오름차순 두 자리 '-' 연결, 한 줄 하나, 줄 끝 개행, 숫자 순 정렬, SHA-256"
+}
